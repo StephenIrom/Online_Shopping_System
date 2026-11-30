@@ -1,0 +1,4 @@
+Product Name: Wireless Mouse
+ID: WM0001
+Quantity: 100
+Price: 999
